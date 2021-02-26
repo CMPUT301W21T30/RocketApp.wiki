@@ -1,3 +1,3 @@
 Welcome to the RocketApp wiki!
 
-![](RocketApp/Screen Shot 2021-02-25 at 8.18.21 PM.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/Screen%20Shot%202021-02-25%20at%208.18.21%20PM.png)
