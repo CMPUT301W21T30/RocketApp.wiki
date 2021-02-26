@@ -1,1 +1,1 @@
-![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/Project%20UML.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/UML/Project%20UML.png)
