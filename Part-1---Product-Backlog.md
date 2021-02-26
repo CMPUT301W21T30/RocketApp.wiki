@@ -1,0 +1,1 @@
+Our product backlog was created using GitHub Projects for a Kanban Board, as well as GitHub Issues for detailed tracking information of each issue.
