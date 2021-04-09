@@ -13,3 +13,13 @@ Storyboard for Project Part 3 of RocketApp.
 ![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/11.png)
 ![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/12.png)
 ![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/13.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/14.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/15.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/16.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/17.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/18.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/19.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/20.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/21.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/22.png)
+
