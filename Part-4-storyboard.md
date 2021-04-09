@@ -1,0 +1,15 @@
+Storyboard for Project Part 3 of RocketApp.
+
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/1.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/2.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/3.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/4.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/5.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/6.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/7.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/8.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/9.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/10.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/11.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/12.png)
+![Image](https://github.com/CMPUT301W21T30/RocketApp/blob/main/doc/part2/storyboard1.5/13.png)
